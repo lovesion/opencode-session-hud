@@ -1,0 +1,42 @@
+{
+  "name": "opencode-cc-session-hud",
+  "version": "0.1.0",
+  "description": "A live one-line session HUD above the composer for OpenCode Desktop: turns, steps, tok/s, tokens, cache hit rate, context fill and optional quota windows.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./rpc": "./src/rpc.ts",
+    "./gui-experimental": "./gui-experimental.cjs"
+  },
+  "files": [
+    "src",
+    "gui-experimental.cjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "vite build"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-desktop",
+    "hud",
+    "statusline",
+    "tokens",
+    "quota"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lovesion/opencode-cc-session-hud.git"
+  },
+  "dependencies": {
+    "@opencode/plugin": "^2.4.0"
+  },
+  "devDependencies": {
+    "solid-js": "^1.9.0",
+    "vite": "^8.0.0",
+    "vite-plugin-solid": "^2.11.0"
+  }
+}
