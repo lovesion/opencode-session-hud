@@ -1,5 +1,5 @@
 {
-  "name": "opencode-cc-session-hud",
+  "name": "opencode-session-hud",
   "version": "0.1.0",
   "description": "A live one-line session HUD above the composer for OpenCode Desktop: turns, steps, tok/s, tokens, cache hit rate, context fill and optional quota windows.",
   "license": "MIT",
@@ -29,7 +29,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/lovesion/opencode-cc-session-hud.git"
+    "url": "git+https://github.com/lovesion/opencode-session-hud.git"
   },
   "dependencies": {
     "@opencode/plugin": "^2.4.0"

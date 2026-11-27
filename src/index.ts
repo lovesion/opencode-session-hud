@@ -72,7 +72,7 @@ function path(data: unknown, dotted: string): unknown {
 }
 
 export default Plugin.define({
-  id: "cc-session-hud",
+  id: "session-hud",
   async setup(ctx) {
     const opts: Record<string, any> = ctx.options ?? {}
     const lang = String(opts.language ?? "en")

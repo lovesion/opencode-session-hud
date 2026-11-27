@@ -1,4 +1,4 @@
-# opencode-cc-session-hud
+# opencode-session-hud
 
 [中文说明](README.zh-CN.md)
 
@@ -23,10 +23,10 @@ windows read from any HTTP endpoint. Click the pill to see token, cache, context
 ## Install
 
 ```sh
-opencode plugin add github:lovesion/opencode-cc-session-hud
+opencode plugin add github:lovesion/opencode-session-hud
 ```
 
-Then open **Settings → Extensions → Plugins** and make sure `opencode-cc-session-hud` is enabled, or restart the
+Then open **Settings → Extensions → Plugins** and make sure `opencode-session-hud` is enabled, or restart the
 desktop app.
 
 To install from a local clone instead, add the directory to `~/.config/opencode/opencode.json`:
@@ -35,7 +35,7 @@ To install from a local clone instead, add the directory to `~/.config/opencode/
 {
   "plugins": [
     {
-      "package": "/absolute/path/to/opencode-cc-session-hud",
+      "package": "/absolute/path/to/opencode-session-hud",
       "options": {
         "language": "zh"
       }

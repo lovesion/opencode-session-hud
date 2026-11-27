@@ -1,4 +1,4 @@
-# opencode-cc-session-hud
+# opencode-session-hud
 
 [English](README.md)
 
@@ -22,10 +22,10 @@
 ## 安装
 
 ```sh
-opencode plugin add github:lovesion/opencode-cc-session-hud
+opencode plugin add github:lovesion/opencode-session-hud
 ```
 
-然后在 **Settings → Extensions → Plugins** 里确认 `opencode-cc-session-hud` 已启用，或重启桌面版。
+然后在 **Settings → Extensions → Plugins** 里确认 `opencode-session-hud` 已启用，或重启桌面版。
 
 从本地目录安装的话，把目录加进 `~/.config/opencode/opencode.json`：
 
@@ -33,7 +33,7 @@ opencode plugin add github:lovesion/opencode-cc-session-hud
 {
   "plugins": [
     {
-      "package": "/absolute/path/to/opencode-cc-session-hud",
+      "package": "/absolute/path/to/opencode-session-hud",
       "options": {
         "language": "zh"
       }

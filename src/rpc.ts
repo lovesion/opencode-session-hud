@@ -4,7 +4,7 @@ const str = { type: "string" } as const;
 const num = { type: "number" } as const;
 
 export const Hud = Rpc.define({
-  id: "cc-session-hud",
+  id: "session-hud",
   methods: {
     snapshot: {
       input: {
